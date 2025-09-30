@@ -1,0 +1,24 @@
+{
+  "rover_id": "rover-001",
+  "timestamp": "2024-01-15T10:30:00Z",
+  "gps_lat": 37.7749,
+  "gps_lon": -122.4194,
+  "battery_level": 85,
+  "temperature": 22.5,
+  "humidity": 45,
+  "speed": 2.3,
+  "heading": 180,
+  "sensors": {
+    "accelerometer": {
+      "x": 0.1,
+      "y": -0.2,
+      "z": 9.8
+    },
+    "gyroscope": {
+      "x": 0.01,
+      "y": 0.02,
+      "z": -0.01
+    }
+  },
+  "status": "active"
+}
